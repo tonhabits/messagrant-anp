@@ -1,0 +1,56 @@
+# ===== Secrets & environment (JANGAN pernah di-commit) =====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials.json
+
+# ===== Build artifacts =====
+build/
+dist/
+out/
+*.wasm
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+CMakeCache.txt
+CMakeFiles/
+cmake-build-*/
+
+# ===== Node / web tooling =====
+node_modules/
+package-lock.json
+yarn.lock
+.pnpm-store/
+
+# ===== Python (relay / tooling) =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ===== Runtime data & storage chunks =====
+data/
+chunks/
+*.rbn
+*.safetensors
+.vault/
+snapshots/
+
+# ===== Editor / OS =====
+.vscode/*
+!.vscode/settings.json.example
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Logs & temp =====
+*.log
+tmp/
+.cache/
