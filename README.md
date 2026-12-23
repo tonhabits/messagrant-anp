@@ -18,3 +18,7 @@ Lihat [docs/blueprint.md](docs/blueprint.md) untuk peta arsitektur lengkap dan s
 ## Build
 
 Belum ada kode sumber. Fondasi build (CMake native + Emscripten) ditambahkan pada tahap 1 sesuai blueprint.
+
+## Lisensi
+
+MIT — lihat `LICENSE`.
